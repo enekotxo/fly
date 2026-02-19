@@ -1,0 +1,5 @@
+{
+  "name": "Fly Déménagement - Expert en Déménagement en Suisse Romande",
+  "description": "Entreprise de déménagement leader à Lausanne et en Suisse Romande. Déménagement, nettoyage de fin de bail et débarras. Devis gratuit en 30 minutes.",
+  "requestFramePermissions": ["geolocation"]
+}
